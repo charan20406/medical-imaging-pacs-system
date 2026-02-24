@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search</title>
+    <link rel="stylesheet" href="css/style.css">
+    <nav><center><h1>DICOM Web PACS</h1>
+
+    <button><a href="upload.html">Upload DICOM</a></button>
+    <button><a href="search.html">Search Study</a></button></center></nav>
+</head>
+<body>
+
+<div class="container"><center>
+    <h2>Search Study</h2>
+
+    <input type="text" id="studyIdInput" placeholder="Enter StudyInstanceUID">
+    <button onclick="searchStudy()">Search</button>
+
+    <div id="result"></div></center>
+</div>
+
+<script src="js/search.js"></script>
+</body>
+</html>
